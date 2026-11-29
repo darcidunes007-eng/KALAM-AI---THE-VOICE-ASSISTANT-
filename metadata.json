@@ -1,0 +1,6 @@
+{
+  "name": "KALAM AI",
+  "description": "Technology That Understands People. Intelligence That Helps Everyone. Multilingual voice-first citizen assistance platform.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
